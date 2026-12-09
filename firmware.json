@@ -3,28 +3,28 @@
     "gateway": {
       "target": "gateway",
       "target_id": 1,
-      "version": 31,
-      "size": 76672,
-      "image_size": 143232,
+      "version": 32,
+      "size": 76068,
+      "image_size": 142628,
       "header_gap": 66560,
-      "sha256": "1a661a6c4da6f4a8f80d2a6f079f10399e73887a8128b7b4ce366fd4f6f3275b",
-      "signature": "e528c5d96ea01fd8c7270c4c9435f4c0b9ce4f57f529beeb12b0ee1c7e167db3797f579533bc38748cd64fb3505f7251cc6cd8b48e3a9b83ab170cee41bb3bda",
+      "sha256": "2f2a85849a7f28d1df1a8f1c68c60b86bbfeef9f331453827bb88dfb4a627a32",
+      "signature": "9766b8903ff70988ab4aedfdc635303ee2d639b42d33ec9e509fa20d7e241a2405b2a05a968dc41b2a060f5f024adf39b772120035299f5be760bcfbe5a10599",
       "signature_algorithm": "ECDSA-P256-SHA256",
       "encryption": "AES-256-CTR",
-      "file": "gateway_v31.fwimg"
+      "file": "gateway_v32.fwimg"
     },
     "device1": {
       "target": "device1",
       "target_id": 2,
-      "version": 7,
+      "version": 8,
       "size": 239108,
       "image_size": 240132,
       "header_gap": 1024,
-      "sha256": "134007539015756b82616041e5545239f23c02d4b1eb95a618895d39274829c1",
-      "signature": "01ed469b39f1cb7b4ecbf73e21d861b749332478104cab2421d5d7ad949526fe321ef99ffc873ec19aed9f6a21145f384bef41141f67cb16f4e074cb087fe1b6",
+      "sha256": "d58ca62038ee0e3c9c838bd3d147618a759b91d82e946320954b1cacd6c77915",
+      "signature": "470ac5b190ecfae0a52d9730942bb89da7284921af4a8e22a0c30865e9cd8eed529a0eb87baeccdc2c81fef6282bbc2cc066e190adef6855a8e0e454190a14cf",
       "signature_algorithm": "ECDSA-P256-SHA256",
       "encryption": "AES-256-CTR",
-      "file": "device1_v7.fwimg"
+      "file": "device1_v8.fwimg"
     }
   }
 }
