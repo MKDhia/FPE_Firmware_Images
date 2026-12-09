@@ -16,15 +16,15 @@
     "device1": {
       "target": "device1",
       "target_id": 2,
-      "version": 9,
-      "size": 239056,
-      "image_size": 240080,
+      "version": 11,
+      "size": 239104,
+      "image_size": 240128,
       "header_gap": 1024,
-      "sha256": "4b3ef71dede15f85afe5e85ba940249651eb44c6d0d074b49bc592c8c3cdbabd",
-      "signature": "710bd655381c2c069472cc40ffd90df41be9a235a586071d4372a327bcdadd7327f0b04aa5b280d78e8d7a704a38066923b78a9ac8ae3dc56ad4b0b3edfba36e",
+      "sha256": "6a4a02cad7a200c7e048cb2e05e39cc4e406cf400aa7f9ffd5e703ec364578e3",
+      "signature": "56997f0175324b419d492042c259998687af278fd0635aad25054a91496962940ea4accfd20fd51ebda406aa76d099a38dd7eef680508a74d4d3d1779da95641",
       "signature_algorithm": "ECDSA-P256-SHA256",
       "encryption": "AES-256-CTR",
-      "file": "device1_v9.fwimg"
+      "file": "device1_v11.fwimg"
     }
   }
 }
