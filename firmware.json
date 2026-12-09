@@ -3,15 +3,15 @@
     "gateway": {
       "target": "gateway",
       "target_id": 1,
-      "version": 32,
+      "version": 33,
       "size": 76068,
       "image_size": 142628,
       "header_gap": 66560,
-      "sha256": "2f2a85849a7f28d1df1a8f1c68c60b86bbfeef9f331453827bb88dfb4a627a32",
-      "signature": "9766b8903ff70988ab4aedfdc635303ee2d639b42d33ec9e509fa20d7e241a2405b2a05a968dc41b2a060f5f024adf39b772120035299f5be760bcfbe5a10599",
+      "sha256": "b9411e6d1f71c440640b7689c3262d63a32858abd096565752f9dee6a1d96ea0",
+      "signature": "6a2ae5e48c5b67ea70a0c5ac41ed4c822d01c33d1cbe49b1b2991a8b68339042c13dde06a680d3f475e5694ab6afb83072096d841c8c2429746b0f41365c2923",
       "signature_algorithm": "ECDSA-P256-SHA256",
       "encryption": "AES-256-CTR",
-      "file": "gateway_v32.fwimg"
+      "file": "gateway_v33.fwimg"
     },
     "device1": {
       "target": "device1",
